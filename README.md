@@ -4,10 +4,10 @@ A Python desktop application designed to help users manage weekly food budgets, 
 ## Application Preview
 
 ### Dashboard
-![Dashboard](screenshots/Expenses_Dashboard.png)
+![Dashboard](Expenses_Dashboard.png)
 
 ### Weekly Spending History
-![Weekly History](screenshots/Weekly_history.png)
+![Weekly History](Weekly_history.png)
 
 
 ## Features
